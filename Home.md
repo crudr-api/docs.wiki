@@ -1,1 +1,2 @@
-Welcome to the cruder wiki!
+
+`var crud = new CRUDer('api_key', options);`
