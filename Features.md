@@ -1,3 +1,6 @@
+## Realtime updates
+
+Using web sockets CRUDr can push notifications to a page even after it's loaded... 
 
 
 ## No Server-side SDKs 
