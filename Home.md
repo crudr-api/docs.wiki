@@ -1,4 +1,6 @@
-`var crud = new CRUDr('api_key', options);`
+```
+crudr.connect('api_key', options, function(){ ... });
+```
 
 Apart from subscribing to messages you can store them automatically in a variety of key-value stores
 
