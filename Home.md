@@ -15,5 +15,5 @@ DELETE /crudr/delete/:domain/:id
 
 :domain can be identical to a backend defined in the configuration or a substring of a backend following the syntax: 
 ```
-backend = name-domain
+backend = name_domain
 ```
