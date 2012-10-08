@@ -3,19 +3,19 @@
 ##Persistent connection storage for everyone
 
 ### What is CRUDr?
-CRUDr is an open source module for socket-enabled CRUD operations in Node.js  
 CRUDr is an open source library that utilizes sockets to make CRUD (create, read, update and delete) operations in real-time. 
 
 ### Why is CRUDr different to other services?
-CRUDr has no connection limitations like Pusher. In addition, CRUDr handles storage.
+CRUDr has no connection limitations. In addition, CRUDr handles storage.
 
-CRUDr is more lightweight and more generic than Firebase.
-Firebase provides an API to interact with your data on their server, but you have no control over how or where it is stored.
+CRUDr is lightweight and open.
+CRUDr doesn't tie you to an API to interact with your data. You have no control over how and where it is stored.
 
-With CRUDr, you are in control of your own database storage. Currently CRUDr has built in support for mongoDB and simpleDB (AWS).
+### What databases does CRUDr support?
+Currently CRUDr has built in support for mongoDB and simpleDB (AWS).
 
 ### Can I connect to other databases?
-Sure, CRUDr is database agnostic. Currently there are built in methods for mongoDB and simpleDB. However you can easily create your own methods to connect to any database you like. 
+Sure, CRUDr is database agnostic. Currently there are built in helpers for mongoDB and simpleDB. However you can easily create your own helper to connect to any database you like. 
 If you do, please consider contributing to the project so that others can benefit.
 
 ### What are sockets?
