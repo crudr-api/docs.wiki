@@ -2,14 +2,14 @@
 
 ##Persistent connection storage for everyone
 
-### What does CRUDr do?
-CRUDr is an open source module for socket-enabled CRUD operations in Node.js
+### What is CRUDr?
+CRUDr is an open source module for socket-enabled CRUD operations in Node.js  
 CRUDr is an open source library that utilizes sockets to make CRUD (create, read, update and delete) operations in real-time. 
 
 ### Why is CRUDr different to other services?
 CRUDr has no connection limitations like Pusher. In addition, CRUDr handles storage.
 
-CRUDs is more lightweight and more generic than Firebase.
+CRUDr is more lightweight and more generic than Firebase.
 Firebase provides an API to interact with your data on their server, but you have no control over how or where it is stored.
 
 With CRUDr, you are in control of your own database storage. Currently CRUDr has built in support for mongoDB and simpleDB (AWS).
@@ -20,7 +20,7 @@ If you do, please consider consider contributing to the project so that others c
 
 ### What are sockets?
 Mozilla.org defines WebSockets as follows:
-WebSockets is an advanced technology that makes it possible to open an interactive communication session between the user's browser and a server. With this API, you can send messages to a server and receive event-driven responses without having to poll the server for a reply.
+> WebSockets is an advanced technology that makes it possible to open an interactive communication session between the user's browser and a server. With this API, you can send messages to a server and receive event-driven responses without having to poll the server for a reply.
 In other words, WebSockets are create a connection between the server and the user that stays open, allowing persistant connection for data to flow and facilitating apps that require a constant flow of information from user to server in real-time. Good examples would include chat services and online games.
 
 ### What do I need to have setup to get started using CRUDr?
