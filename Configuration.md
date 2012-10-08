@@ -26,14 +26,12 @@ For example:
 options.db = {
   "backend_name" : {DB}
 }
-
-``
+```
 
 If only one db is required for the whole "backends" list then **options.db** can be collapsed to 
 
 ```
 options.db = {DB}
-
 ```
 
  
