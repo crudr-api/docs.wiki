@@ -6,10 +6,11 @@
 CRUDr is an open source library that utilizes sockets to make CRUD (create, read, update and delete) operations in real-time. 
 
 ### Why is CRUDr different to other services?
-CRUDr has no connection limitations. In addition, CRUDr handles storage.
-
-CRUDr is lightweight and open.
-CRUDr doesn't tie you to an API to interact with your data. You have no control over how and where it is stored.
+*CRUDr has no connection limitations. 
+*CRUDr handles storage.
+*CRUDr is lightweight and open.
+*CRUDr doesn't tie you to an API to interact with your data. 
+*With CRUDr, you have control over how and where your data is stored.
 
 ### What databases does CRUDr support?
 Currently CRUDr has built in support for mongoDB and simpleDB (AWS).
