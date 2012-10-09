@@ -15,7 +15,7 @@ PUT /crudr/:domain/:id
 DELETE /crudr/:domain/:id
 ```
 
-:domain can be identical to a backend defined in the configuration or a substring of a backend following the syntax: 
+**:domain** can be identical to a backend defined in the configuration or a substring of a backend following the syntax: 
 ```
 backend = name_domain
 ```
