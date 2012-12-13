@@ -9,5 +9,5 @@ The response is handled by the client.js lib - which expects a response object l
   expires_in : "2013-08-10"
 }
 ```
-
+the cookie created will be set to expire at the "expires_in" date. 
 
