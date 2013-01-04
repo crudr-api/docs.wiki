@@ -7,9 +7,9 @@ Most of all, remember to have fun :)
 1. Create an account with [crudr.com](http://crudr.com/account/login)
 
 2. Include the CRUDr script tag in your HTML
-	
+```	
 	<script src="http://crudr.com/client.js"></script>
-
+```
 
 
     
