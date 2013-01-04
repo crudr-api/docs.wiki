@@ -28,7 +28,18 @@ Most of all, remember to have fun :)
 	<script src="http://crudr.com/client.js"></script>
 ```
 
-5. Call the CRUDr function passing your key and secret:
+5. Call the CRUDr function passing your key and secret. Following is an example of a JavaScript code snippet:
+
+```
+var options = {
+	key : "30467c05e5c9f3ebcae811c1a915c21c", 
+	secret : "ed931e5c0e4558aa11b7a2cc3f82d41b"
+};
+
+crudr.connect( options, function(){
+    	
+});
+```
 
 
     
