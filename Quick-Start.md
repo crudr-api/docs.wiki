@@ -28,7 +28,7 @@ Most of all, remember to have fun :)
 	<script src="http://crudr.com/client.js"></script>
 ```
 
-5. Call the CRUDr function passing your key and secret. Following is an example of a JavaScript code snippet:
+5. In your app code, call the crudr.connect method passing your key and secret. Following is an example of a JavaScript code snippet:
 
 ```
 var options = {
