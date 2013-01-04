@@ -15,14 +15,20 @@ Most of all, remember to have fun :)
 
 
 
-3. 
+3. Click the name of your new application in the list.
+
+    You should see your Key and Secret which you will need to setup your app.
 
 
 
-3. Include the CRUDr script tag in your HTML
+
+
+4. Include the CRUDr script tag in your HTML
 ```	
 	<script src="http://crudr.com/client.js"></script>
 ```
+
+5. Call the CRUDr function passing your key and secret:
 
 
     
