@@ -48,7 +48,7 @@ Here you can also setup your backends and edit any other setting if desired.
 ```
 
 <br />
-**5. In your app code, call the crudr.connect method passing your key and secret. **
+**5. In your app code, call the crudr.connect method passing your key and secret.**
 Following is an example of a JavaScript code snippet:
 
 ```
