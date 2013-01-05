@@ -2,13 +2,13 @@
 
 To get started ideally you will already have an app that you want to add CRUDr functionality to. CRUDr is designed to get you up and running with minimal effort. If you get stuck at any stage please [shout out for help](http://crudr.com/support). 
 
-Most of all, remember to have fun :)
-
 <br />
 1. Create an account with [crudr.com](http://crudr.com/account/login)
 
 <br />
 2. From the Home screen, in the Applications panel click ["Create new application"](http://crudr.com/app/create)
+
+![Create app](http://cdn.crudr.com/assets/img/docs/app_create.png)
 
 Fill in the fields in the form and when you're done, click the Create button.
 
