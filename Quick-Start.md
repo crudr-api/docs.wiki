@@ -22,7 +22,7 @@ You should now be taken back to the Applications list and you should see your ne
 
 You should see your Key and Secret which you will need to setup your app.
 
-Here you can also setup your backends
+Here you can also setup your backends and edit any other setting if desired.
 
 ![App details](http://cdn.crudr.com/assets/img/docs/app_details.png)
 
