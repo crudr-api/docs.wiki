@@ -6,6 +6,11 @@ To get started ideally you will already have an app that you want to add CRUDr f
 1. Create an account with [crudr.com](http://crudr.com/account/login)
 
 <br />
+2. Click ["Settings"](http://crudr.com/account), then from the window click ["New Store"](http://crudr.com/store/create)
+
+![Create app](http://cdn.crudr.com/assets/img/docs/store_create.png)
+
+<br />
 2. From the Home screen, in the Applications panel click ["Create new application"](http://crudr.com/app/create)
 
 <br />
