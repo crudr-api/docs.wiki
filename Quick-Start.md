@@ -6,9 +6,6 @@ Most of all, remember to have fun :)
 
 
 1. Create an account with [crudr.com](http://crudr.com/account/login)
-
-
-
 <br />
 2. From the Home screen, in the Applications panel click ["Create new application"](http://crudr.com/app/create)
 
@@ -17,7 +14,7 @@ Most of all, remember to have fun :)
       You should then go back to the Applications list where you will see your new application.
 
 
-
+<br />
 3. Click the name of your new application in the list.
 
     You should see your Key and Secret which you will need to setup your app.
