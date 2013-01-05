@@ -4,10 +4,12 @@ To get started ideally you will already have an app that you want to add CRUDr f
 
 <br />
 **1. Create an account with [crudr.com](http://crudr.com/account/login)**
+
 You can either create an account with CRUDr or if you prefer, connect using your Github account.
 
 <br />
 **2. Create a data store.**
+
 Click ["Settings"](http://crudr.com/account), then underneath the Connected Storage heading click ["New Store"](http://crudr.com/store/create)
 
 Choose your database type (MongoDB or SimpleDB) and then fill in your database information on the page. When you're done, click "Create".
