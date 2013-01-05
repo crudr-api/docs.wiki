@@ -8,13 +8,17 @@ To get started ideally you will already have an app that you want to add CRUDr f
 <br />
 2. Click ["Settings"](http://crudr.com/account), then underneath the Connected Storage heading click ["New Store"](http://crudr.com/store/create)
 
+Choose your database type (MongoDB or SimpleDB) and then fill in your database information on the page. When you're done, click "Create".
+
 ![Create app](http://cdn.crudr.com/assets/img/docs/store_create.png)
 
-<br />
-2. From the Home screen, in the Applications panel click ["Create new application"](http://crudr.com/app/create)
+You should now be taken back to your Account Details page and you should see your new store listed underneath the Connected Storage heading.
 
 <br />
-3. Fill out the information on the page. When you're done, click "Create"
+3. From the Home screen, in the Applications panel click ["Create new application"](http://crudr.com/app/create)
+
+<br />
+4. Fill out the information on the page. When you're done, click "Create"
 
 ![Create app](http://cdn.crudr.com/assets/img/docs/app_create.png)
 
