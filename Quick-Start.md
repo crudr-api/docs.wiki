@@ -6,6 +6,7 @@ Most of all, remember to have fun :)
 
 
 1. Create an account with [crudr.com](http://crudr.com/account/login)
+
 <br />
 2. From the Home screen, in the Applications panel click ["Create new application"](http://crudr.com/app/create)
 
