@@ -8,9 +8,12 @@ To get started ideally you will already have an app that you want to add CRUDr f
 <br />
 2. From the Home screen, in the Applications panel click ["Create new application"](http://crudr.com/app/create)
 
+<br />
+3. Fill out the information on the page. When you're done, click "Create"
+
 ![Create app](http://cdn.crudr.com/assets/img/docs/app_create.png)
 
-Fill in the fields in the form and when you're done, click the Create button.
+
 
 You should then go back to the Applications list where you will see your new application.
 
