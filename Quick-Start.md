@@ -9,7 +9,7 @@ Most of all, remember to have fun :)
 
 
 
-
+<br />
 2. From the Home screen, in the Applications panel click ["Create new application"](http://crudr.com/app/create)
 
       Fill in the fields in the form and when you're done, click the Create button.
