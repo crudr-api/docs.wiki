@@ -22,6 +22,8 @@ You should now be back to the Applications list where you will see your new appl
 
 You should see your Key and Secret which you will need to setup your app.
 
+Here you can also setup your backends
+
 ![App details](http://cdn.crudr.com/assets/img/docs/app_details.png)
 
 <br />
