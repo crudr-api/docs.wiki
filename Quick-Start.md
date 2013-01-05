@@ -15,7 +15,7 @@ To get started ideally you will already have an app that you want to add CRUDr f
 
 
 
-You should now be back to the Applications list where you will see your new application.
+You should now be taken back to the Applications list and you should see your new application listed.
 
 <br />
 4. Click the name of your new application in the list.
