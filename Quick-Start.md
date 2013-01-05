@@ -34,8 +34,9 @@ Fill out the information on the page. When you're done, click "Create"
 
 You should now be taken back to the Applications list and you should see your new application listed.
 
-<br />
 Click the name of your new application in the list.
+
+![Application list](http://cdn.crudr.com/assets/img/docs/app_list.png)
 
 You should see your Key and Secret which you will need to setup your app.
 
