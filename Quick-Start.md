@@ -37,8 +37,8 @@ Here you can also setup your backends
 
 ```
 var options = {
-	key : "30467c05e5c9f3ebcae811c1a915c21c", 
-	secret : "ed931e5c0e4558aa11b7a2cc3f82d41b"
+	key : "abcdefghijklmnop123456", 
+	secret : "xyzabcdefghijklmnop123456"
 };
 
 crudr.connect( options, function(){
