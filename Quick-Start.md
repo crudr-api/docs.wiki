@@ -6,7 +6,7 @@ To get started ideally you will already have an app that you want to add CRUDr f
 1. Create an account with [crudr.com](http://crudr.com/account/login)
 
 <br />
-2. Click ["Settings"](http://crudr.com/account), then from the window click ["New Store"](http://crudr.com/store/create)
+2. Click ["Settings"](http://crudr.com/account), then underneath the Connected Storage heading click ["New Store"](http://crudr.com/store/create)
 
 ![Create app](http://cdn.crudr.com/assets/img/docs/store_create.png)
 
