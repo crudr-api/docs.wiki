@@ -19,7 +19,7 @@ Choose your database type (MongoDB or SimpleDB) and then fill in your database i
 You should now be taken back to your Account Details page and you should see your new store listed underneath the Connected Storage heading.
 
 <br />
-**3. Create a new application **
+**3. Create a new application**
 
 From the Home screen, in the Applications panel click ["Create new application"](http://crudr.com/app/create)
 
