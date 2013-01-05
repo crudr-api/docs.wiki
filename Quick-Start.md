@@ -18,6 +18,7 @@ You should then go back to the Applications list where you will see your new app
 3. Click the name of your new application in the list.
 
 You should see your Key and Secret which you will need to setup your app.
+[http://cdn.crudr.com/assets/img/docs/app_details.png](App details)
 
 <br />
 4. Include the CRUDr script tag in your HTML
