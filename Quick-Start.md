@@ -4,7 +4,7 @@ To get started ideally you will already have an app that you want to add CRUDr f
 
 Most of all, remember to have fun :)
 
-
+<br />
 1. Create an account with [crudr.com](http://crudr.com/account/login)
 
 <br />
@@ -14,21 +14,18 @@ Most of all, remember to have fun :)
 
       You should then go back to the Applications list where you will see your new application.
 
-
 <br />
 3. Click the name of your new application in the list.
 
     You should see your Key and Secret which you will need to setup your app.
 
-
-
-
-
+<br />
 4. Include the CRUDr script tag in your HTML
 ```	
 	<script src="http://crudr.com/client.js"></script>
 ```
 
+<br />
 5. In your app code, call the crudr.connect method passing your key and secret. Following is an example of a JavaScript code snippet:
 
 ```
