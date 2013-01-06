@@ -1,3 +1,3 @@
 # Table of contents
 
-[Home][home]
+[Quick start][Quick-Start]
