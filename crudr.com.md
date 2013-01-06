@@ -1,3 +1,3 @@
 # Table of contents
 
-[Quick start][Quick-Start]
+[Quick-Start]
