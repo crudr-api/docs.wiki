@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 ```
 crudr.connect('api_key', options, callback);
 ```
@@ -19,3 +20,6 @@ DELETE 	/crudr/:domain/:id
 ```
 backend = name_domain
 ```
+=======
+Welcome to the docs wiki!
+>>>>>>> 9f1daf88b1aabb3a12c13158f44dfdefd3455280
